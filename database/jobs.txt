@@ -1,0 +1,10 @@
+30000001,Software Engineer,Develop software,20000001,2025-09-30,เปิด
+30000002,System Analyst,Analyze systems,20000001,2025-09-25,เปิด
+30000003,Data Scientist,Work with data,20000002,2025-09-28,เปิด
+30000004,Web Developer,Frontend & Backend,20000002,2025-09-27,ปิด
+30000005,Network Engineer,Manage network,20000001,2025-09-29,เปิด
+30000006,UX Designer,Design UI/UX,20000002,2025-09-30,เปิด
+30000007,QA Tester,Test software,20000001,2025-09-26,เปิด
+30000008,IT Support,Support users,20000002,2025-09-28,เปิด
+30000009,Mobile Developer,Develop apps,20000001,2025-09-30,เปิด
+30000010,Database Admin,Manage DB,20000002,2025-09-27,ปิด

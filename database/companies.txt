@@ -1,0 +1,2 @@
+20000001,TechCorp,contact@techcorp.com,Bangkok
+20000002,SoftWorks,hr@softworks.com,Chiang Mai
